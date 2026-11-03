@@ -28,6 +28,14 @@
   line-height: 1.7;
 }
 
+#live .gigs__cancellation {
+  margin: 16px 0;
+  color: #ff9aa8;
+  font-family: system-ui, sans-serif;
+  font-size: .9375rem;
+  line-height: 1.7;
+}
+
 #live .gig {
   position: relative;
   grid-template-columns: 76px minmax(0, 1fr) auto;

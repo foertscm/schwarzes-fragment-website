@@ -105,6 +105,7 @@
 .event-hero__status--free     { background: rgba(0,180,120,.2); color: #6fe0a3; border: 1px solid rgba(0,180,120,.5); }
 .event-hero__status--soldout  { background: rgba(220,40,60,.25); color: #ff9aa8; border: 1px solid rgba(220,40,60,.5); }
 .event-hero__status--past     { background: rgba(255,255,255,.1); color: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.2); }
+.event-hero__status--cancelled { background: rgba(220,40,60,.25); color: #ff9aa8; border: 1px solid rgba(220,40,60,.5); }
 
 /* Countdown to event start (JS in js/countdown.js drives the digits) */
 .event-countdown {
@@ -226,6 +227,7 @@
 	border: 1px solid var(--live-panel-border);
 	border-radius: 10px;
 }
+.event-cancellation { border-left: 3px solid #ff9aa8; }
 .event-section__title {
 	font-family: 'Orbitron', system-ui, sans-serif;
 	font-size: .85rem;
@@ -600,6 +602,11 @@ a.history-stat--upcoming:focus-visible {
 	border-color: rgba(107,77,242,.55);
 	background: rgba(107,77,242,.18);
 	color: #b2a3ff;
+}
+.history-table__badge--cancelled {
+	border-color: rgba(220,40,60,.5);
+	background: rgba(220,40,60,.15);
+	color: #ff9aa8;
 }
 
 /* Standalone narrative block (e.g. Pause & Comeback section). Centered
