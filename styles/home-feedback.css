@@ -70,6 +70,14 @@
   overflow-wrap: break-word;
 }
 
+.audience-feedback__quote .audience-feedback__original {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
 .audience-feedback__quote figcaption {
   margin-top: 10px;
   color: #6fdde8;
