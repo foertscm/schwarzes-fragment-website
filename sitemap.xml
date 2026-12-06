@@ -110,6 +110,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://schwarzes-fragment.de/live/aggrotech-night-vol2-erfurt.html"/>
   </url>
 
+  <!-- DUNKELSTROM Edition V — Symphony of Shadows @ X-Bar, München -->
+  <url>
+    <loc>https://schwarzes-fragment.de/live/dunkelstrom-v-x-bar-muenchen.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schwarzes-fragment.de/live/dunkelstrom-v-x-bar-muenchen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schwarzes-fragment.de/live/dunkelstrom-v-x-bar-muenchen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schwarzes-fragment.de/live/dunkelstrom-v-x-bar-muenchen.html"/>
+  </url>
+
   <!-- First Contact · Berlin @ Galerie ZeitZone -->
   <url>
     <loc>https://schwarzes-fragment.de/live/berlin-zeitzone.html</loc>
